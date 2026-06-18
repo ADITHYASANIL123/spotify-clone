@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" 
+     viewBox="0 0 24 24" 
+     width="24" height="24" 
+     fill="none" 
+     stroke="currentColor" 
+     stroke-width="1.5">
+  <!-- Sharp Play Triangle (pointing left) -->
+  <polygon points="18,4 9,12 18,20" fill="none" stroke-linejoin="round"/>
+  
+  <!-- Vertical Line on the Left -->
+  <line x1="4" y1="5" x2="4" y2="19" stroke-linecap="round"/>
+</svg>
+
